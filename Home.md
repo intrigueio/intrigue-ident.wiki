@@ -5,13 +5,13 @@ Welcome to the intrigue-ident wiki!
 
 Ident is a service (application and network service) fingerprinting library?
 
-** Does it support X? **
+**Does it support X?**
 
 Have a look for yourself! https://github.com/intrigueio/intrigue-ident/tree/master/checks
 
 Checks are organized by service type, then by vendor, with eack check listed as its own entry in the vendor file.  
 
-** What's the difference between ident and Intrigue core? **
+**What's the difference between ident and Intrigue Core?**
 
 Core is a general data gathering engine. Ident is focused on the challenge of service fingerprinting (and very light configuration data gathering)
 
