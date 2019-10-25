@@ -3,7 +3,7 @@ Welcome to the intrigue-ident wiki!
 
 **What is Ident?**
 
-Ident is a service (application and network service) fingerprinting library?
+Ident is a service (application and network service) fingerprinting library
 
 **Does it support X?**
 
