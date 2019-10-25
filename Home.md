@@ -25,5 +25,5 @@ A couple design principles that were not possible with existing solutions guided
  - It should be able to quickly infer vulnerabilities based on working backward from a CPE when version information is available.
  - It should work well as a cli tool AND an embeddable library
  - It should be simple and painless to contribute through standardized checks.
- - The license should allow the software  be as free as possible. 
+ - The [license](https://github.com/intrigueio/intrigue-ident/blob/master/LICENSE.md) should allow the software  be as free as possible. 
 
